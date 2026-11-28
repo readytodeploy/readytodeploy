@@ -215,3 +215,25 @@ dialog .action { margin-top: 8px; }
 .plan-terms { margin-bottom: 18px; }
 .plan-card .action { margin-top: auto; }
 .plans-note { font-size: .875rem; margin: 14px 0 0; }
+
+.academy-promo { min-width: 0; margin: 24px 0 0; }
+.academy-promo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background: var(--deep);
+}
+.academy-promo figcaption { margin-top: 8px; color: var(--muted); font-size: .875rem; }
+@media (min-width: 860px) {
+  .storefront .intro-block {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 4vw, 48px);
+    padding: clamp(30px, 4vw, 54px);
+  }
+  .storefront .intro-block h1 { font-size: clamp(2.3rem, 4.35vw, 3.7rem); }
+  .academy-promo { margin: 0; }
+}
