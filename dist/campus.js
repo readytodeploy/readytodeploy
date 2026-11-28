@@ -5,17 +5,18 @@ const stripe = {
 };
 
 const courses = [
-  {title: 'Tu primer deploy', category: 'CLOUD', description: 'Publica una página y verifica que cargue correctamente.', available: true},
-  {title: 'Diseña tu primera API', category: 'SOFTWARE', description: 'Define un endpoint, su respuesta y sus casos de error.'},
-  {title: 'Automatiza un proceso con IA', category: 'IA APLICADA', description: 'Convierte una tarea repetitiva en un flujo medible.'},
+  {title: 'Tu primer deploy', category: 'CLOUD', thumbnail: 'assets/curso-cloud.webp', description: 'Publica una página y verifica que cargue correctamente.', available: true},
+  {title: 'Diseña tu primera API', category: 'SOFTWARE', thumbnail: 'assets/curso-api.webp', description: 'Define un endpoint, su respuesta y sus casos de error.'},
+  {title: 'Automatiza un proceso con IA', category: 'IA APLICADA', thumbnail: 'assets/curso-ai.webp', description: 'Convierte una tarea repetitiva en un flujo medible.'},
 ];
 
 const rail = document.querySelector('#course-rail');
 const template = document.querySelector('#course-card');
 for (const course of courses) {
   const card = template.content.cloneNode(true);
+  card.querySelector('.course-thumbnail').src = course.thumbnail;
   card.querySelector('.course-category').textContent = course.category;
-  card.querySelector('.card-meta').textContent = course.available ? '1 hora · Acceso por 12 meses' : '1 hora · En preparación';
+  card.querySelector('.card-meta').textContent = course.available ? 'Acceso por 12 meses' : 'En preparación';
   card.querySelector('h3').textContent = course.title;
   card.querySelector('.card-description').textContent = course.description;
   card.querySelector('.card-price').textContent = course.available ? 'US$10' : 'US$10 · Precio previsto';

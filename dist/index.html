@@ -6,8 +6,8 @@
   <meta name="description" content="Cursos prácticos de tecnología en una hora. Explora una clase de muestra y prueba el proceso de compra.">
   <title>Ready to Deploy Academy · Cursos prácticos de tecnología</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="campus.css?v=4">
-  <script src="campus.js" type="module"></script>
+  <link rel="stylesheet" href="campus.css?v=5">
+  <script src="campus.js?v=5" type="module"></script>
 </head>
 <body class="storefront">
   <header class="site-header">
@@ -87,10 +87,14 @@
   <footer class="site-footer shell">Ready to Deploy Academy</footer>
   <template id="course-card">
     <article class="catalog-card">
-      <div class="cover"><span class="course-category"></span><span class="cover-mark" aria-hidden="true">↗</span></div>
+      <div class="cover">
+        <img class="course-thumbnail" width="768" height="432" loading="lazy" decoding="async" alt="">
+        <span class="course-duration">1 hora</span>
+      </div>
       <div class="card-content">
-        <p class="card-meta"></p>
+        <p class="course-category"></p>
         <h3></h3>
+        <p class="card-meta"></p>
         <p class="card-description"></p>
         <p class="card-price"></p>
         <div class="card-actions"></div>

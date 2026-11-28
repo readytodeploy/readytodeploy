@@ -19,18 +19,39 @@ h2 { font-size: clamp(38px, 5vw, 56px); margin: 0; }
 .carousel-controls button, .dialog-close button { min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); background: var(--card); }
 .carousel-controls button:disabled { opacity: .35; cursor: default; }
 .course-rail { display: grid; grid-auto-flow: column; grid-auto-columns: 88%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
-.catalog-card { min-width: 0; display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; scroll-snap-align: start; }
-.cover { min-height: 110px; background: var(--deep); color: var(--deep-text); padding: 14px; display: flex; justify-content: space-between; align-items: start; }
-.catalog-card:nth-child(2) .cover { background: var(--surface); color: var(--ink); }
-.catalog-card:nth-child(3) .cover { background: var(--accent); color: var(--accent-ink); }
-.cover-mark { font-size: 3rem; line-height: 1; }
-.course-category, .card-meta { font-size: .74rem; font-weight: 750; }
-.card-content { display: flex; flex-direction: column; align-items: start; flex: 1; padding: 16px; }
-.card-content h3 { margin-bottom: 7px; }
+.catalog-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+.cover {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--deep);
+}
+.course-thumbnail { display: block; width: 100%; height: 100%; object-fit: cover; }
+.course-duration {
+  position: absolute;
+  inset: auto 8px 8px auto;
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: #111b27;
+  color: #fff;
+  font-size: .8125rem;
+  font-weight: 700;
+}
+.card-content { display: flex; flex-direction: column; align-items: start; flex: 1; padding: 12px 2px 4px; }
+.course-category { color: var(--red); font-size: .8125rem; font-weight: 750; margin-bottom: 4px; }
+.card-content h3 { margin-bottom: 4px; font-size: 1.08rem; line-height: 1.3; }
 .card-meta, .card-description, .small, .notice { color: var(--muted); }
-.card-meta, .card-description { margin-bottom: 12px; }
-.card-price { font-size: 1.2rem; font-weight: 800; margin: auto 0 12px; }
+.card-meta { font-size: .875rem; margin-bottom: 8px; }
+.card-description { margin-bottom: 12px; }
+.card-price { font-size: 1rem; font-weight: 750; margin: auto 0 8px; }
 .card-actions { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+.card-actions:empty { display: none; }
 .card-actions .action { flex: 1 1 auto; }
 .lesson video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--deep); border-radius: var(--radius); }
 .lesson-actions, .download-panel { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
