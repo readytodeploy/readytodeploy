@@ -1,8 +1,8 @@
-# Checklist de tu primer deploy
+# Checklist do seu primeiro deploy
 
-- [ ] Localiza el index.html, las hojas de estilo, los scripts y los recursos.
-- [ ] Configura la carpeta de salida en el servicio de alojamiento.
-- [ ] Comprueba que los archivos estén en el commit que vas a publicar.
-- [ ] Abre la URL pública en una ventana de incógnito y en el móvil.
-- [ ] Revisa la portada, los estilos, los botones y los enlaces de descarga.
-- [ ] Anota la URL y el commit para poder repetir la publicación.
+- [ ] Localize o index.html, as folhas de estilo, os scripts e os recursos.
+- [ ] Configure a pasta de saída no serviço de hospedagem.
+- [ ] Confira se os arquivos estão no commit que será publicado.
+- [ ] Abra a URL pública em uma janela anônima e no celular.
+- [ ] Confira a página inicial, os estilos, os botões e os links de download.
+- [ ] Anote a URL e o commit para poder repetir a publicação.
