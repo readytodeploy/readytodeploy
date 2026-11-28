@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR" data-palette="brand" data-base="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ready to Deploy: da ideia à produção. Tutoriais e cursos práticos de nuvem, DevOps e IA, e serviços para colocar seu produto em produção.">
+  <meta name="theme-color" content="#2547F4">
+  <title>Ready to Deploy · Da ideia à produção</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="es" href="../">
+  <link rel="alternate" hreflang="pt-BR" href="./">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../campus.css?v=10">
+  <link rel="stylesheet" href="../brand.css?v=1">
+  <script src="../campus.js?v=10" type="module"></script>
+</head>
+<body class="storefront">
+  <header class="site-header">
+    <div class="header-inner shell">
+      <a class="brand" href="./" aria-label="Ready to Deploy Academy, início">
+        <img class="brand-symbol" src="../assets/logo-symbol.svg" width="40" height="34" alt="">
+        <span class="brand-word"><span>ready to <b>deploy</b></span><small>ACADEMY</small></span>
+      </a>
+      <div class="header-tools">
+        <nav class="academy-nav" aria-label="Navegação principal">
+          <a href="#gratis">Tutoriais grátis</a>
+          <a href="#cursos">Cursos</a>
+          <a href="#precios">Planos</a>
+          <a href="#empresas">Empresas</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Idioma">
+          <a href="../" hreflang="es" lang="es">ES</a>
+          <a href="./" hreflang="pt-BR" lang="pt-BR" aria-current="true">PT</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro-block" id="inicio">
+      <div class="intro-content">
+        <p class="kicker">DA IDEIA À PRODUÇÃO</p>
+        <h1>O novo da nuvem e da IA, <em>pronto para produção.</em></h1>
+        <p class="intro-tagline">Da ideia à produção. Construído para escalar.</p>
+        <p>Entenda e aplique em minutos o que AWS, Docker, Kubernetes e a IA lançam: como colocar em produção, quanto custa e o que pode dar errado.</p>
+        <div class="intro-actions">
+          <a class="action" href="#muestra">Ver aula demonstrativa</a>
+          <a class="action secondary" href="#cursos">Explorar cursos</a>
+        </div>
+        <p class="pipeline-line" aria-label="build, test e deploy concluídos"><span class="prompt">&gt;</span> build <span aria-hidden="true">·</span> test <span aria-hidden="true">·</span> deploy <span class="ok">✓</span></p>
+      </div>
+      <figure class="academy-promo">
+        <video controls playsinline preload="none" width="1280" height="720"
+          poster="../assets/presentacion-academia.jpg" aria-labelledby="academy-promo-caption">
+          <source src="../assets/presentacion-academia.mp4" type="video/mp4">
+        </video>
+        <figcaption id="academy-promo-caption">Conheça a Ready to Deploy Academy · 10 s</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-block" id="gratis" aria-labelledby="free-title">
+      <div class="block-heading">
+        <div><p class="kicker">TUTORIAIS GRÁTIS</p><h2 id="free-title">Cada lançamento, explicado em minutos</h2></div>
+      </div>
+      <p class="section-lede">Acompanhamos as novidades oficiais das grandes ferramentas e transformamos tudo em vídeos curtos e gratuitos, em espanhol e com versão em português.</p>
+      <div class="free-grid">
+        <article class="free-card">
+          <span class="free-tag">AWS</span>
+          <h3>Lançamentos da nuvem</h3>
+          <p>Qual serviço saiu, para que serve e como colocá-lo em produção na sua conta.</p>
+        </article>
+        <article class="free-card">
+          <span class="free-tag">DOCKER · KUBERNETES</span>
+          <h3>Containers e deploy</h3>
+          <p>Novidades de Docker, Kubernetes e CI/CD com um exemplo que você pode repetir hoje.</p>
+        </article>
+        <article class="free-card">
+          <span class="free-tag">IA</span>
+          <h3>IA aplicada ao seu produto</h3>
+          <p>Novos modelos e ferramentas de IA, integrados com critério de produção e de custos.</p>
+        </article>
+      </div>
+      <ul class="free-steps" aria-label="O que cada tutorial cobre">
+        <li>o que é</li><li>como colocar em produção</li><li>quanto custa</li><li>o que pode dar errado</li>
+      </ul>
+      <p class="free-note">Em breve no YouTube, TikTok, Instagram, LinkedIn e X como <strong>@readytodeploy</strong>.</p>
+    </section>
+
+    <section class="section-block lesson" id="muestra" aria-labelledby="lesson-title">
+      <div class="block-heading">
+        <div><p class="kicker">AULA DEMONSTRATIVA</p><h2 id="lesson-title">Publique seu primeiro site</h2></div>
+      </div>
+      <p class="section-lede">Veja como publicar uma página estática, verificar se ela funciona e compartilhar o link.</p>
+      <div class="video-frame">
+        <video id="preview-player" controls playsinline preload="none"
+          poster="../assets/aula-rtd-16x9.jpg" aria-labelledby="lesson-title" data-mobile-poster="../assets/aula-rtd-9x16.jpg">
+          <source src="../assets/aula-rtd-9x16.mp4" type="video/mp4" media="(max-width: 600px)">
+          <source src="../assets/aula-rtd-16x9.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p id="lesson-status" class="notice" role="status" hidden></p>
+      <div class="lesson-actions">
+        <a class="action" href="#cursos">Explorar cursos</a>
+        <details class="transcript"><summary>Ler o passo a passo</summary>
+          <p>Encontre o arquivo index.html e seus recursos, configure a pasta de saída no serviço de hospedagem e abra a URL pública para conferir a página inicial, os estilos e os links.</p>
+        </details>
+      </div>
+    </section>
+    <details class="checklist" id="descargas">
+      <summary><span><span class="kicker">RECURSO GRATUITO</span><strong>Checklist de publicação</strong></span><span id="checklist-count">0 de 6</span></summary>
+      <div class="checklist-body">
+        <progress id="checklist-progress" max="6" value="0" aria-label="Progresso do checklist"></progress>
+        <div id="checklist-items">
+          <label><input type="checkbox" value="1"><span><strong>Arquivos prontos</strong><small>Localize o index.html, os estilos, os scripts e os recursos.</small></span></label>
+          <label><input type="checkbox" value="2"><span><strong>Pasta de saída configurada</strong><small>Selecione a pasta que contém o site no serviço de hospedagem.</small></span></label>
+          <label><input type="checkbox" value="3"><span><strong>Versão confirmada</strong><small>Verifique se o commit inclui todos os arquivos da publicação.</small></span></label>
+          <label><input type="checkbox" value="4"><span><strong>URL pública aberta</strong><small>Confira a página inicial em uma janela anônima e no celular.</small></span></label>
+          <label><input type="checkbox" value="5"><span><strong>Recursos conferidos</strong><small>Teste os estilos, os botões e os downloads na URL pública.</small></span></label>
+          <label><input type="checkbox" value="6"><span><strong>Entrega documentada</strong><small>Salve a URL e o commit para poder repetir a publicação.</small></span></label>
+        </div>
+        <p class="small" id="checklist-status" role="status">Seu progresso fica salvo neste navegador.</p>
+        <a class="text-button" href="../assets/checklist-deploy-pt.md" download>Baixar versão em texto</a>
+      </div>
+    </details>
+    <section class="section-block" id="cursos" aria-labelledby="course-heading">
+      <div class="block-heading">
+        <div><p class="kicker">AULAS PRÁTICAS</p><h2 id="course-heading">Escolha seu curso</h2></div>
+      </div>
+      <div class="course-grid" id="course-grid"></div>
+    </section>
+    <section class="section-block access-plans" id="precios" aria-labelledby="plans-title">
+      <div class="plans-intro">
+        <h2 id="plans-title">Escolha como aprender</h2>
+        <p>Acesse o catálogo com uma assinatura mensal ou um passe de um mês.</p>
+      </div>
+      <div class="plan-grid">
+        <article class="plan-card plan-card-recurring" aria-labelledby="monthly-title">
+          <h3 id="monthly-title">Assinatura mensal</h3>
+          <p class="plan-price"><strong>US$25</strong> <span>por mês</span></p>
+          <p class="plan-terms">Renovação mensal. Cancele quando quiser.</p>
+          <a class="action" href="https://buy.stripe.com/test_6oU14ngOx9c80Kz8nae3e01">Testar assinatura</a>
+        </article>
+        <article class="plan-card" aria-labelledby="pass-title">
+          <h3 id="pass-title">Passe de um mês</h3>
+          <p class="plan-price"><strong>US$50</strong> <span>pagamento único</span></p>
+          <p class="plan-terms">Acesso por um mês, sem renovação automática.</p>
+          <a class="action secondary" href="https://buy.stripe.com/test_00w7sL55PagcfFtgTGe3e02">Testar passe de um mês</a>
+        </article>
+      </div>
+      <p class="plans-note">Os pagamentos estão em modo de teste. O catálogo incluído será confirmado antes do lançamento.</p>
+    </section>
+
+    <section class="section-block services" id="empresas" aria-labelledby="services-title">
+      <div class="block-heading">
+        <div><p class="kicker">PARA EMPRESAS E STARTUPS</p><h2 id="services-title">Colocamos seu produto em produção</h2></div>
+      </div>
+      <p class="section-lede">Arquitetura, MVP, infraestrutura, automação de deploys e operação contínua. Você recebe um sistema funcionando, documentado e com clareza sobre quanto custa mantê-lo.</p>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>RTD Audit</h3>
+          <p class="service-moment">ANTES DE LANÇAR</p>
+          <p>Revisão de arquitetura, infraestrutura, segurança, custos e preparação para produção.</p>
+          <p class="service-out">Diagnóstico técnico e plano de ação priorizado.</p>
+        </article>
+        <article class="service-card">
+          <h3>RTD Launch</h3>
+          <p class="service-moment">O LANÇAMENTO</p>
+          <p>Infraestrutura, domínio, TLS, deploys automáticos, backups e monitoramento.</p>
+          <p class="service-out">Aplicação operando e infraestrutura documentada.</p>
+        </article>
+        <article class="service-card">
+          <h3>RTD Care</h3>
+          <p class="service-moment">EM PRODUÇÃO</p>
+          <p>Gestão contínua, manutenção, monitoramento, otimização de custos e suporte com níveis de serviço.</p>
+          <p class="service-out">Acompanhamento técnico para sustentar e melhorar a operação.</p>
+        </article>
+      </div>
+      <p class="framework"><b>RTD Framework:</b> Discover → Design → Build → Validate → Deploy → Operate → Optimize</p>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="brand" href="./" aria-label="Ready to Deploy, início">
+      <img class="brand-symbol" src="../assets/logo-symbol.svg" width="40" height="34" alt="">
+      <span class="brand-word"><span>ready to <b>deploy</b></span></span>
+    </a>
+    <p class="footer-tagline">Da ideia à produção. Construído para escalar.</p>
+    <p class="footer-social">Em breve no LinkedIn, Instagram, X, YouTube e TikTok: <code>@readytodeploy</code></p>
+  </footer>
+  <template id="course-card">
+    <article class="catalog-card">
+      <div class="cover">
+        <img class="course-thumbnail" width="768" height="432" loading="lazy" decoding="async" alt="">
+        <span class="course-duration">1 hora</span>
+      </div>
+      <div class="card-content">
+        <p class="course-category"></p>
+        <h3></h3>
+        <p class="card-meta"></p>
+        <p class="card-description"></p>
+        <div class="card-footer">
+          <p class="card-price"></p>
+          <div class="card-actions"></div>
+        </div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
