@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="pt-BR" href="pt/">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="campus.css?v=10">
-  <link rel="stylesheet" href="brand.css?v=1">
+  <link rel="stylesheet" href="brand.css?v=2">
   <script src="campus.js?v=10" type="module"></script>
 </head>
 <body class="storefront">
@@ -46,7 +46,6 @@
           <a class="action" href="#muestra">Ver la clase de muestra</a>
           <a class="action secondary" href="#cursos">Explorar cursos</a>
         </div>
-        <p class="pipeline-line" aria-label="build, test y deploy completados"><span class="prompt">&gt;</span> build <span aria-hidden="true">·</span> test <span aria-hidden="true">·</span> deploy <span class="ok">✓</span></p>
       </div>
       <figure class="academy-promo">
         <video controls playsinline preload="none" width="1280" height="720"
@@ -90,11 +89,11 @@
         <div><p class="kicker">CLASE DE MUESTRA</p><h2 id="lesson-title">Publica tu primer sitio web</h2></div>
       </div>
       <p class="section-lede">Mira cómo una página estática se convierte en un sitio público que puedes verificar y compartir.</p>
-      <div class="video-frame is-wide">
+      <div class="video-frame">
         <video id="preview-player" controls playsinline preload="none"
-          poster="assets/primer-deploy-poster.jpg" aria-labelledby="lesson-title">
-          <source src="assets/primer-deploy.mp4?v=2" type="video/mp4">
-          <track src="assets/primer-deploy.vtt?v=2" kind="captions" srclang="es" label="Español">
+          poster="assets/aula-rtd-16x9.jpg" aria-labelledby="lesson-title" data-mobile-poster="assets/aula-rtd-9x16.jpg">
+          <source src="assets/aula-rtd-9x16.mp4" type="video/mp4" media="(max-width: 600px)">
+          <source src="assets/aula-rtd-16x9.mp4" type="video/mp4">
         </video>
       </div>
       <p id="lesson-status" class="notice" role="status" hidden></p>
