@@ -3,9 +3,9 @@ const stripe = {
 };
 
 const courses = [
-  {title: 'Tu primer deploy', category: 'CLOUD', thumbnail: 'assets/curso-cloud.webp', description: 'Publica una página y verifica que cargue correctamente.', available: true},
-  {title: 'Diseña tu primera API', category: 'SOFTWARE', thumbnail: 'assets/curso-api.webp', description: 'Define un endpoint, su respuesta y sus casos de error.'},
-  {title: 'Automatiza un proceso con IA', category: 'IA APLICADA', thumbnail: 'assets/curso-ai.webp', description: 'Convierte una tarea repetitiva en un flujo medible.'},
+  {title: 'Seu primeiro deploy', category: 'NUVEM', thumbnail: 'assets/curso-cloud.webp', description: 'Publique uma página e verifique se ela carrega corretamente.', available: true},
+  {title: 'Crie sua primeira API', category: 'SOFTWARE', thumbnail: 'assets/curso-api.webp', description: 'Defina um endpoint, sua resposta e os cenários de erro.'},
+  {title: 'Automatize um processo com IA', category: 'IA APLICADA', thumbnail: 'assets/curso-ai.webp', description: 'Transforme uma tarefa repetitiva em um fluxo com resultados mensuráveis.'},
 ];
 
 const courseGrid = document.querySelector('#course-grid');
@@ -14,41 +14,28 @@ for (const course of courses) {
   const card = template.content.cloneNode(true);
   card.querySelector('.course-thumbnail').src = course.thumbnail;
   card.querySelector('.course-category').textContent = course.category;
-  card.querySelector('.card-meta').textContent = course.available ? 'Acceso por 12 meses' : 'En preparación';
+  card.querySelector('.card-meta').textContent = course.available ? 'Acesso por 12 meses' : 'Em preparação';
   card.querySelector('h3').textContent = course.title;
   card.querySelector('.card-description').textContent = course.description;
-  card.querySelector('.card-price').textContent = course.available ? 'US$10' : 'US$10 · Precio previsto';
+  card.querySelector('.card-price').textContent = course.available ? 'US$10' : 'US$10 · Preço previsto';
   if (course.available) {
     const buy = document.createElement('a');
     buy.href = stripe.course;
     buy.className = 'action';
-    buy.textContent = 'Probar compra';
-    buy.setAttribute('aria-label', 'Probar compra de Tu primer deploy en Stripe');
+    buy.textContent = 'Testar compra';
+    buy.setAttribute('aria-label', 'Testar a compra do curso Seu primeiro deploy no Stripe');
     card.querySelector('.card-actions').append(buy);
   }
   courseGrid.append(card);
 }
 
 const video = document.querySelector('#preview-player');
-const play = document.querySelector('.video-play');
 const videoStatus = document.querySelector('#lesson-status');
-function showVideoStatus(message) {
-  videoStatus.textContent = message;
+const isMobile = matchMedia('(max-width: 600px)');
+if (isMobile.matches) video.poster = 'assets/aula-rtd-9x16.jpg';
+video.querySelector('source:last-of-type').addEventListener('error', () => {
+  videoStatus.textContent = 'Não foi possível carregar o vídeo. Você pode ler o passo a passo abaixo.';
   videoStatus.hidden = false;
-}
-
-play.addEventListener('click', async () => {
-  try {
-    await video.play();
-    video.controls = true;
-    play.hidden = true;
-    video.focus({preventScroll: true});
-  } catch {
-    showVideoStatus('El video no se pudo reproducir. Puedes leer la clase debajo.');
-  }
-});
-video.querySelector('source').addEventListener('error', () => {
-  showVideoStatus('El video no se pudo cargar. Puedes leer la clase debajo.');
 });
 
 const checklist = document.querySelector('#descargas');
@@ -72,7 +59,7 @@ checklist.addEventListener('change', () => {
   try {
     localStorage.setItem(storageKey, JSON.stringify(items.filter(item => item.checked).map(item => item.value)));
   } catch {
-    checklistStatus.textContent = 'El progreso está disponible hasta que cierres esta página.';
+    checklistStatus.textContent = 'Seu progresso fica disponível até você fechar esta página.';
   }
 });
 if (location.hash === '#descargas') checklist.open = true;

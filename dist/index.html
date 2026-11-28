@@ -1,33 +1,33 @@
 <!doctype html>
-<html lang="es" data-palette="premium">
+<html lang="pt-BR" data-palette="premium">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Cursos prácticos de tecnología en una hora. Explora una clase de muestra y prueba el proceso de compra.">
-  <title>Ready to Deploy Academy · Cursos prácticos de tecnología</title>
+  <meta name="description" content="Cursos práticos de tecnologia em uma hora. Confira uma aula demonstrativa e teste o processo de compra.">
+  <title>Ready to Deploy Academy · Cursos práticos de tecnologia</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="campus.css?v=8">
-  <script src="campus.js?v=7" type="module"></script>
+  <link rel="stylesheet" href="campus.css?v=9">
+  <script src="campus.js?v=9" type="module"></script>
 </head>
 <body class="storefront">
   <header class="site-header">
     <div class="header-inner shell">
       <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">↗</span><span>READY TO DEPLOY<small>ACADEMY</small></span></a>
-      <nav class="academy-nav" aria-label="Navegación principal">
-        <a href="#muestra">Clase de muestra</a>
+      <nav class="academy-nav" aria-label="Navegação principal">
+        <a href="#muestra">Aula demonstrativa</a>
         <a href="#cursos">Cursos</a>
-        <a href="#precios">Planes</a>
+        <a href="#precios">Planos</a>
       </nav>
     </div>
   </header>
   <main class="shell">
     <section class="intro-block" id="inicio">
       <div class="intro-content">
-        <p class="kicker">ACADEMIA DE TECNOLOGÍA</p>
-        <h1>Aprende en 60 minutos.<br><em>Despliega hoy.</em></h1>
-        <p>Tecnología aplicada, sin rodeos.</p>
+        <p class="kicker">ACADEMIA DE TECNOLOGIA</p>
+        <h1>Aprenda em 60 minutos.<br><em>Publique hoje.</em></h1>
+        <p>Tecnologia aplicada, direto ao ponto.</p>
         <div class="intro-actions">
-          <a class="action" href="#muestra">Ver la clase de muestra</a>
+          <a class="action" href="#muestra">Ver aula demonstrativa</a>
           <a class="action secondary" href="#cursos">Explorar cursos</a>
         </div>
       </div>
@@ -36,71 +36,71 @@
           poster="assets/presentacion-academia.jpg" aria-labelledby="academy-promo-caption">
           <source src="assets/presentacion-academia.mp4" type="video/mp4">
         </video>
-        <figcaption id="academy-promo-caption">Conoce Ready to Deploy Academy · 10 s</figcaption>
+        <figcaption id="academy-promo-caption">Conheça a Ready to Deploy Academy · 10 s</figcaption>
       </figure>
     </section>
     <section class="section-block lesson" id="muestra" aria-labelledby="lesson-title">
       <div class="block-heading">
-        <div><p class="kicker">CLASE DE MUESTRA</p><h2 id="lesson-title">Publica tu primer sitio web</h2></div>
+        <div><p class="kicker">AULA DEMONSTRATIVA</p><h2 id="lesson-title">Publique seu primeiro site</h2></div>
       </div>
-      <p class="section-lede">Mira cómo una página estática se convierte en un sitio público que puedes verificar y compartir.</p>
+      <p class="section-lede">Veja como publicar uma página estática, verificar se ela funciona e compartilhar o link.</p>
       <div class="video-frame">
-      <video id="preview-player" playsinline preload="metadata" poster="assets/primer-deploy-poster.jpg" aria-label="Vista previa de Tu primer deploy">
-        <source src="assets/primer-deploy.mp4?v=2" type="video/mp4">
-        <track src="assets/primer-deploy.vtt?v=2" kind="captions" srclang="es" label="Español">
-      </video>
-      <button class="video-play" type="button" aria-label="Reproducir la demostración" aria-controls="preview-player"><span aria-hidden="true">▶</span></button>
+        <video id="preview-player" controls playsinline preload="none"
+          poster="assets/aula-rtd-16x9.jpg" aria-labelledby="lesson-title">
+          <source src="assets/aula-rtd-9x16.mp4" type="video/mp4" media="(max-width: 600px)">
+          <source src="assets/aula-rtd-16x9.mp4" type="video/mp4">
+        </video>
       </div>
       <p id="lesson-status" class="notice" role="status" hidden></p>
       <div class="lesson-actions">
         <a class="action" href="#cursos">Explorar cursos</a>
-        <details class="transcript"><summary>Leer la clase</summary>
-          <p>Localiza el archivo index.html y sus recursos, configura la carpeta de salida en el servicio de alojamiento y abre la URL pública para comprobar la portada, los estilos y los enlaces.</p>
+        <details class="transcript"><summary>Ler o passo a passo</summary>
+          <p>Encontre o arquivo index.html e seus recursos, configure a pasta de saída no serviço de hospedagem e abra a URL pública para conferir a página inicial, os estilos e os links.</p>
         </details>
       </div>
     </section>
     <details class="checklist" id="descargas">
-      <summary><span><span class="kicker">RECURSO GRATUITO</span><strong>Checklist de despliegue</strong></span><span id="checklist-count">0 de 6</span></summary>
+      <summary><span><span class="kicker">RECURSO GRATUITO</span><strong>Checklist de publicação</strong></span><span id="checklist-count">0 de 6</span></summary>
       <div class="checklist-body">
-        <progress id="checklist-progress" max="6" value="0" aria-label="Progreso de la checklist"></progress>
+        <progress id="checklist-progress" max="6" value="0" aria-label="Progresso do checklist"></progress>
         <div id="checklist-items">
-          <label><input type="checkbox" value="1"><span><strong>Archivos listos</strong><small>Localiza index.html, los estilos, los scripts y los recursos.</small></span></label>
-          <label><input type="checkbox" value="2"><span><strong>Salida configurada</strong><small>Selecciona la carpeta que contiene el sitio en tu servicio de alojamiento.</small></span></label>
-          <label><input type="checkbox" value="3"><span><strong>Versión confirmada</strong><small>Verifica que el commit incluya todos los archivos del despliegue.</small></span></label>
-          <label><input type="checkbox" value="4"><span><strong>URL pública abierta</strong><small>Comprueba la portada en una ventana privada y en un celular.</small></span></label>
-          <label><input type="checkbox" value="5"><span><strong>Recursos comprobados</strong><small>Prueba estilos, botones y descargas en la URL pública.</small></span></label>
-          <label><input type="checkbox" value="6"><span><strong>Entrega documentada</strong><small>Guarda la URL y el commit para poder repetir el despliegue.</small></span></label>
+          <label><input type="checkbox" value="1"><span><strong>Arquivos prontos</strong><small>Localize o index.html, os estilos, os scripts e os recursos.</small></span></label>
+          <label><input type="checkbox" value="2"><span><strong>Pasta de saída configurada</strong><small>Selecione a pasta que contém o site no serviço de hospedagem.</small></span></label>
+          <label><input type="checkbox" value="3"><span><strong>Versão confirmada</strong><small>Verifique se o commit inclui todos os arquivos da publicação.</small></span></label>
+          <label><input type="checkbox" value="4"><span><strong>URL pública aberta</strong><small>Confira a página inicial em uma janela anônima e no celular.</small></span></label>
+          <label><input type="checkbox" value="5"><span><strong>Recursos conferidos</strong><small>Teste os estilos, os botões e os downloads na URL pública.</small></span></label>
+          <label><input type="checkbox" value="6"><span><strong>Entrega documentada</strong><small>Salve a URL e o commit para poder repetir a publicação.</small></span></label>
         </div>
-        <p class="small" id="checklist-status" role="status">Tu progreso se guarda en este navegador.</p>
-        <a class="text-button" href="assets/checklist-deploy.md" download>Descargar versión de texto</a>
+        <p class="small" id="checklist-status" role="status">Seu progresso fica salvo neste navegador.</p>
+        <a class="text-button" href="assets/checklist-deploy.md" download>Baixar versão em texto</a>
       </div>
     </details>
     <section class="section-block" id="cursos" aria-labelledby="course-heading">
       <div class="block-heading">
-        <div><p class="kicker">CLASES PRÁCTICAS</p><h2 id="course-heading">Elige tu curso</h2></div>
+        <div><p class="kicker">AULAS PRÁTICAS</p><h2 id="course-heading">Escolha seu curso</h2></div>
       </div>
       <div class="course-grid" id="course-grid"></div>
     </section>
     <section class="section-block access-plans" id="precios" aria-labelledby="plans-title">
       <div class="plans-intro">
-        <h2 id="plans-title">Elige cómo aprender</h2>
-        <p>Accede al catálogo con una suscripción mensual o con un pase de un mes.</p>
+        <h2 id="plans-title">Escolha como aprender</h2>
+        <p>Acesse o catálogo com uma assinatura mensal ou um passe de um mês.</p>
       </div>
       <div class="plan-grid">
         <article class="plan-card plan-card-recurring" aria-labelledby="monthly-title">
-          <h3 id="monthly-title">Suscripción mensual</h3>
-          <p class="plan-price"><strong>US$25</strong> <span>al mes</span></p>
-          <p class="plan-terms">Se renueva cada mes. Puedes cancelar cuando quieras.</p>
-          <a class="action" href="https://buy.stripe.com/test_6oU14ngOx9c80Kz8nae3e01">Probar suscripción</a>
+          <h3 id="monthly-title">Assinatura mensal</h3>
+          <p class="plan-price"><strong>US$25</strong> <span>por mês</span></p>
+          <p class="plan-terms">Renovação mensal. Cancele quando quiser.</p>
+          <a class="action" href="https://buy.stripe.com/test_6oU14ngOx9c80Kz8nae3e01">Testar assinatura</a>
         </article>
         <article class="plan-card" aria-labelledby="pass-title">
-          <h3 id="pass-title">Pase de un mes</h3>
-          <p class="plan-price"><strong>US$50</strong> <span>pago único</span></p>
-          <p class="plan-terms">Acceso durante un mes, sin renovación automática.</p>
-          <a class="action secondary" href="https://buy.stripe.com/test_00w7sL55PagcfFtgTGe3e02">Probar pase de un mes</a>
+          <h3 id="pass-title">Passe de um mês</h3>
+          <p class="plan-price"><strong>US$50</strong> <span>pagamento único</span></p>
+          <p class="plan-terms">Acesso por um mês, sem renovação automática.</p>
+          <a class="action secondary" href="https://buy.stripe.com/test_00w7sL55PagcfFtgTGe3e02">Testar passe de um mês</a>
         </article>
       </div>
-      <p class="plans-note">Los pagos están en modo de prueba. El catálogo incluido se confirmará antes del lanzamiento.</p>
+      <p class="plans-note">Os pagamentos estão em modo de teste. O catálogo incluído será confirmado antes do lançamento.</p>
     </section>
   </main>
   <footer class="site-footer shell">Ready to Deploy Academy</footer>
