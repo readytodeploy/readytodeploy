@@ -1,13 +1,21 @@
 WEBVTT
 
 00:00.000 --> 00:05.000
-Tu primer deploy. Publica una página estática y comprueba que funciona.
+Publica tu primer sitio web.
+De un archivo HTML a un enlace que puedes compartir.
 
 00:05.000 --> 00:10.000
-Encuentra index.html y sus recursos.
+Reúne index.html, los estilos y las imágenes
+en la carpeta del sitio.
 
-00:10.000 --> 00:15.000
-Configura la carpeta de salida en tu plataforma.
+00:10.000 --> 00:16.000
+Selecciona dist como carpeta de salida
+e inicia el despliegue.
 
-00:15.000 --> 00:20.000
-Abre la URL pública y comprueba la portada y los recursos.
+00:16.000 --> 00:22.000
+Abre la URL pública y comprueba la portada,
+los estilos y los enlaces.
+
+00:22.000 --> 00:27.000
+Usa la checklist de la página
+para repetir el proceso.
