@@ -1,7 +1,5 @@
 const stripe = {
   course: 'https://buy.stripe.com/test_bJebJ17dXgEAal9dHue3e00',
-  monthly: 'https://buy.stripe.com/test_6oU14ngOx9c80Kz8nae3e01',
-  pass: 'https://buy.stripe.com/test_00w7sL55PagcfFtgTGe3e02',
 };
 
 const courses = [
@@ -29,24 +27,6 @@ for (const course of courses) {
     card.querySelector('.card-actions').append(buy);
   }
   courseGrid.append(card);
-}
-
-const plans = [
-  ['Suscripción mensual', 'US$25 al mes · Cancela cuando quieras', stripe.monthly],
-  ['Pase de un mes', 'US$50 · Pago único, sin renovación', stripe.pass],
-];
-for (const [title, description, url] of plans) {
-  const card = document.createElement('article');
-  const heading = document.createElement('h3');
-  heading.textContent = title;
-  const copy = document.createElement('p');
-  copy.textContent = description;
-  const button = document.createElement('a');
-  button.href = url;
-  button.className = 'action secondary';
-  button.textContent = 'Probar en Stripe';
-  card.append(heading, copy, button);
-  document.querySelector('#plan-grid').append(card);
 }
 
 const video = document.querySelector('#preview-player');

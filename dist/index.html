@@ -6,8 +6,8 @@
   <meta name="description" content="Cursos prácticos de tecnología en una hora. Explora una clase de muestra y prueba el proceso de compra.">
   <title>Ready to Deploy Academy · Cursos prácticos de tecnología</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="campus.css?v=6">
-  <script src="campus.js?v=6" type="module"></script>
+  <link rel="stylesheet" href="campus.css?v=7">
+  <script src="campus.js?v=7" type="module"></script>
 </head>
 <body class="storefront">
   <header class="site-header">
@@ -74,10 +74,26 @@
       </div>
       <div class="course-grid" id="course-grid"></div>
     </section>
-    <section class="section-block" id="precios">
-      <div class="block-heading"><div><p class="kicker">OTRAS FORMAS DE ACCESO</p><h2>Elige cómo aprender</h2></div></div>
-      <div class="plan-grid" id="plan-grid"></div>
-      <p class="small">El catálogo incluido en los planes se confirmará antes del lanzamiento.</p>
+    <section class="section-block access-plans" id="precios" aria-labelledby="plans-title">
+      <div class="plans-intro">
+        <h2 id="plans-title">Elige cómo aprender</h2>
+        <p>Accede al catálogo con una suscripción mensual o con un pase de un mes.</p>
+      </div>
+      <div class="plan-grid">
+        <article class="plan-card plan-card-recurring" aria-labelledby="monthly-title">
+          <h3 id="monthly-title">Suscripción mensual</h3>
+          <p class="plan-price"><strong>US$25</strong> <span>al mes</span></p>
+          <p class="plan-terms">Se renueva cada mes. Puedes cancelar cuando quieras.</p>
+          <a class="action" href="https://buy.stripe.com/test_6oU14ngOx9c80Kz8nae3e01">Probar suscripción</a>
+        </article>
+        <article class="plan-card" aria-labelledby="pass-title">
+          <h3 id="pass-title">Pase de un mes</h3>
+          <p class="plan-price"><strong>US$50</strong> <span>pago único</span></p>
+          <p class="plan-terms">Acceso durante un mes, sin renovación automática.</p>
+          <a class="action secondary" href="https://buy.stripe.com/test_00w7sL55PagcfFtgTGe3e02">Probar pase de un mes</a>
+        </article>
+      </div>
+      <p class="plans-note">Los pagos están en modo de prueba. El catálogo incluido se confirmará antes del lanzamiento.</p>
     </section>
   </main>
   <footer class="site-footer shell">Ready to Deploy Academy</footer>

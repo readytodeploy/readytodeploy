@@ -67,9 +67,6 @@ h2 { font-size: clamp(38px, 5vw, 56px); margin: 0; }
 .transcript p { margin: 8px 0 0; }
 .download-panel { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 20px; justify-content: space-between; }
 .download-panel p:last-child { margin: 7px 0 0; }
-.plan-grid { display: grid; gap: 12px; }
-.plan-grid article { background: var(--card); border: 1px solid var(--line); padding: 16px; border-radius: var(--radius); }
-.plan-grid p { margin-bottom: 12px; }
 .small { font-size: .85rem; margin: 12px 0; }
 .site-footer { min-height: 0; flex-wrap: wrap; padding: 16px 0; justify-content: start; gap: 10px; font-size: .85rem; }
 .site-footer a { margin-right: auto; }
@@ -94,7 +91,7 @@ dialog .action { margin-top: 8px; }
   .shell { width: min(100% - 64px, 1120px); }
   .site-header { padding-inline: max(32px, calc((100% - 1120px)/2)); }
   .intro-block { padding-top: 52px; }
-  .plan-grid, .admin-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1000px) {
   .section-block { padding-block: 36px; }
@@ -166,7 +163,6 @@ dialog .action { margin-top: 8px; }
 .storefront .section-lede { max-width: 60ch; color: var(--muted); margin-bottom: 20px; }
 .storefront .kicker { color: var(--red); letter-spacing: .08em; }
 .storefront .checklist, .storefront .video-frame { max-width: none; }
-.storefront .plan-grid article { background: var(--surface); }
 .video-frame { position: relative; max-width: 940px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-radius: 17px; background: #14181e; box-shadow: 0 14px 38px #28201a20, 0 3px 10px #28201a14; }
 .storefront .lesson video { max-width: none; border-radius: 0; }
 .video-play { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border: 1px solid #ffffff60; border-radius: 50%; color: #fff; background: #171920d9; font-size: 1.1rem; box-shadow: 0 6px 26px #0006; }
@@ -193,3 +189,29 @@ dialog .action { margin-top: 8px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.storefront .access-plans { background: #edf4fb; }
+.plans-intro { margin-bottom: 20px; }
+.plans-intro > p { color: var(--muted); margin: 8px 0 0; }
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 14px;
+}
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+.plan-card-recurring { border-color: var(--red); }
+.plan-card h3 { font-size: 1.125rem; margin-bottom: 12px; }
+.plan-price { display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; margin-bottom: 12px; }
+.plan-price strong { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1; letter-spacing: -.05em; }
+.plan-price span, .plan-terms, .plans-note { color: var(--muted); }
+.plan-terms { margin-bottom: 18px; }
+.plan-card .action { margin-top: auto; }
+.plans-note { font-size: .875rem; margin: 14px 0 0; }
