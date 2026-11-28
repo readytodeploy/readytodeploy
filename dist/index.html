@@ -6,8 +6,8 @@
   <meta name="description" content="Cursos prácticos de tecnología en una hora. Explora una clase de muestra y prueba el proceso de compra.">
   <title>Ready to Deploy Academy · Cursos prácticos de tecnología</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="campus.css?v=5">
-  <script src="campus.js?v=5" type="module"></script>
+  <link rel="stylesheet" href="campus.css?v=6">
+  <script src="campus.js?v=6" type="module"></script>
 </head>
 <body class="storefront">
   <header class="site-header">
@@ -71,12 +71,8 @@
     <section class="section-block" id="cursos" aria-labelledby="course-heading">
       <div class="block-heading">
         <div><p class="kicker">CLASES PRÁCTICAS</p><h2 id="course-heading">Elige tu curso</h2></div>
-        <div class="carousel-controls" aria-label="Navegar por los cursos">
-          <button type="button" data-scroll="-1" aria-label="Curso anterior">←</button>
-          <button type="button" data-scroll="1" aria-label="Curso siguiente">→</button>
-        </div>
       </div>
-      <div class="course-rail" id="course-rail" tabindex="0" aria-label="Catálogo de cursos"></div>
+      <div class="course-grid" id="course-grid"></div>
     </section>
     <section class="section-block" id="precios">
       <div class="block-heading"><div><p class="kicker">OTRAS FORMAS DE ACCESO</p><h2>Elige cómo aprender</h2></div></div>
@@ -96,8 +92,10 @@
         <h3></h3>
         <p class="card-meta"></p>
         <p class="card-description"></p>
-        <p class="card-price"></p>
-        <div class="card-actions"></div>
+        <div class="card-footer">
+          <p class="card-price"></p>
+          <div class="card-actions"></div>
+        </div>
       </div>
     </article>
   </template>

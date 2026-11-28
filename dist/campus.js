@@ -10,7 +10,7 @@ const courses = [
   {title: 'Automatiza un proceso con IA', category: 'IA APLICADA', thumbnail: 'assets/curso-ai.webp', description: 'Convierte una tarea repetitiva en un flujo medible.'},
 ];
 
-const rail = document.querySelector('#course-rail');
+const courseGrid = document.querySelector('#course-grid');
 const template = document.querySelector('#course-card');
 for (const course of courses) {
   const card = template.content.cloneNode(true);
@@ -24,29 +24,12 @@ for (const course of courses) {
     const buy = document.createElement('a');
     buy.href = stripe.course;
     buy.className = 'action';
-    buy.textContent = 'Probar compra en Stripe';
+    buy.textContent = 'Probar compra';
+    buy.setAttribute('aria-label', 'Probar compra de Tu primer deploy en Stripe');
     card.querySelector('.card-actions').append(buy);
   }
-  rail.append(card);
+  courseGrid.append(card);
 }
-
-const carouselButtons = [...document.querySelectorAll('[data-scroll]')];
-function updateCarousel() {
-  carouselButtons[0].disabled = rail.scrollLeft < 2;
-  carouselButtons[1].disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 2;
-}
-for (const button of carouselButtons) {
-  button.addEventListener('click', () => {
-    const step = rail.firstElementChild.getBoundingClientRect().width + 12;
-    rail.scrollBy({
-      left: step * Number(button.dataset.scroll),
-      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
-    });
-  });
-}
-rail.addEventListener('scroll', updateCarousel, {passive: true});
-new ResizeObserver(updateCarousel).observe(rail);
-updateCarousel();
 
 const plans = [
   ['Suscripción mensual', 'US$25 al mes · Cancela cuando quieras', stripe.monthly],
