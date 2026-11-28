@@ -6,20 +6,31 @@
   <meta name="description" content="Cursos prácticos de tecnología en una hora. Explora una clase de muestra y prueba el proceso de compra.">
   <title>Ready to Deploy Academy · Cursos prácticos de tecnología</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="campus.css?v=3">
+  <link rel="stylesheet" href="campus.css?v=4">
   <script src="campus.js" type="module"></script>
 </head>
 <body class="storefront">
   <header class="site-header">
-    <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">↗</span><span>READY TO DEPLOY<small>ACADEMY</small></span></a>
-    <span class="preview-badge"><span>Preview Build · </span>Entorno de pruebas</span>
+    <div class="header-inner shell">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">↗</span><span>READY TO DEPLOY<small>ACADEMY</small></span></a>
+      <nav class="academy-nav" aria-label="Navegación principal">
+        <a href="#muestra">Clase de muestra</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#precios">Planes</a>
+      </nav>
+    </div>
   </header>
   <main class="shell">
     <section class="intro-block" id="inicio">
+      <div class="intro-content">
       <p class="kicker">ACADEMIA DE TECNOLOGÍA</p>
       <h1>Aprende en 60 minutos.<br><em>Despliega hoy.</em></h1>
       <p>Tecnología aplicada, sin rodeos.</p>
-      <a class="action" href="#muestra">Ver la demostración <span aria-hidden="true">↓</span></a>
+      <div class="intro-actions">
+          <a class="action" href="#muestra">Ver la demostración</a>
+          <a class="action secondary" href="#cursos">Explorar cursos</a>
+        </div>
+      </div>
     </section>
     <section class="section-block lesson" id="muestra" aria-labelledby="lesson-title">
       <div class="block-heading">
@@ -35,7 +46,7 @@
       </div>
       <p id="lesson-status" class="notice" role="status" hidden></p>
       <div class="lesson-actions">
-        <a class="action" href="#cursos">Explorar cursos <span aria-hidden="true">↓</span></a>
+        <a class="action" href="#cursos">Explorar cursos</a>
         <details class="transcript"><summary>Leer la clase</summary>
           <p>Localiza el archivo index.html y sus recursos, configura la carpeta de salida en el servicio de alojamiento y abre la URL pública para comprobar la portada, los estilos y los enlaces.</p>
         </details>
@@ -54,7 +65,7 @@
           <label><input type="checkbox" value="6"><span><strong>Entrega documentada</strong><small>Guarda la URL y el commit para poder repetir el despliegue.</small></span></label>
         </div>
         <p class="small" id="checklist-status" role="status">Tu progreso se guarda en este navegador.</p>
-        <a class="text-button" href="assets/checklist-deploy.md" download>Descargar versión de texto ↓</a>
+        <a class="text-button" href="assets/checklist-deploy.md" download>Descargar versión de texto</a>
       </div>
     </details>
     <section class="section-block" id="cursos" aria-labelledby="course-heading">

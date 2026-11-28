@@ -74,17 +74,72 @@ dialog .action { margin-top: 8px; }
   .lesson video { max-width: 840px; }
 }
 
-/* The storefront uses one editorial palette and leaves the demo panel independent. */
-.storefront { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-.storefront h1, .storefront h2 { font-family: inherit; font-weight: 760; letter-spacing: -.065em; line-height: 1.02; }
-.storefront h1 { font-size: clamp(2.55rem, 7.3vw, 5.7rem); }
-.storefront h2 { font-size: clamp(1.85rem, 4.6vw, 3.55rem); }
-.storefront .intro-block { padding: 52px 0 0; }
-.storefront .section-block { padding-block: 0; margin-top: 64px; }
-.storefront .section-lede { max-width: 55ch; color: var(--muted); margin-bottom: 20px; }
-.storefront .site-header { min-height: 64px; }
-.preview-badge { border: 1px solid var(--line); border-radius: 999px; padding: 5px 9px; color: var(--muted); font-size: .68rem; font-weight: 700; text-align: center; }
-.preview-badge span { display: none; }
+.storefront {
+  --red: #125aa4;
+  --primary-hover: #0d447f;
+  --paper: #f3f2ef;
+  --ink: #182637;
+  --muted: #4d5c6a;
+  --surface: #e9f2fa;
+  --card: #fff;
+  --line: #d7e0e8;
+  --accent: #e5eef1;
+  --accent-ink: #183f52;
+  --deep: #183653;
+  --deep-text: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.storefront h1, .storefront h2 {
+  font-family: inherit;
+  font-weight: 750;
+  letter-spacing: -.045em;
+  line-height: 1.08;
+}
+.storefront h1 { font-size: clamp(2.35rem, 6vw, 4.6rem); }
+.storefront h2 { font-size: clamp(1.55rem, 4vw, 2.4rem); }
+.storefront .site-header { background: var(--card); padding: 0; }
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 24px;
+  padding-block: 10px;
+}
+.storefront .brand-icon {
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  font-size: 1.65rem;
+  font-style: normal;
+}
+.academy-nav { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .9rem; font-weight: 650; }
+.academy-nav a { display: flex; align-items: center; min-height: 44px; padding-inline: 4px; }
+.storefront .intro-block {
+  margin-top: 24px;
+  padding: clamp(24px, 6vw, 72px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: radial-gradient(ellipse at 100% 0%, #d1e5f7, transparent 70%), var(--card);
+}
+.intro-content { max-width: 44rem; }
+.intro-content > p:not(.kicker) { color: var(--muted); font-size: 1.12rem; margin-bottom: 24px; }
+.intro-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.storefront .action { justify-content: center; background: var(--red); color: #fff; border-radius: 999px; }
+.storefront .action:hover { opacity: 1; background: var(--primary-hover); }
+.storefront .action.secondary { background: var(--card); color: var(--red); border-color: var(--red); }
+.storefront .action.secondary:hover { background: var(--surface); }
+.storefront .section-block {
+  margin-top: 20px;
+  padding: clamp(16px, 3vw, 30px);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.storefront .section-lede { max-width: 60ch; color: var(--muted); margin-bottom: 20px; }
+.storefront .kicker { color: var(--red); letter-spacing: .08em; }
+.storefront .checklist, .storefront .video-frame { max-width: none; }
+.storefront .plan-grid article { background: var(--surface); }
 .video-frame { position: relative; max-width: 940px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-radius: 17px; background: #14181e; box-shadow: 0 14px 38px #28201a20, 0 3px 10px #28201a14; }
 .storefront .lesson video { max-width: none; border-radius: 0; }
 .video-play { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border: 1px solid #ffffff60; border-radius: 50%; color: #fff; background: #171920d9; font-size: 1.1rem; box-shadow: 0 6px 26px #0006; }
@@ -103,15 +158,11 @@ dialog .action { margin-top: 8px; }
 .checklist label { display: flex; gap: 12px; min-height: 52px; padding: 10px 0; align-items: center; border-top: 1px solid var(--line); cursor: pointer; }
 .checklist input { width: 19px; height: 19px; flex: none; accent-color: var(--red); }
 .checklist label small { display: block; color: var(--muted); }
-.storefront .site-footer { margin-top: 72px; }
-@media (min-width: 680px) {
-  .preview-badge span { display: inline; }
-  .storefront .intro-block { padding-top: 94px; }
-  .storefront .section-block { margin-top: 120px; }
-  .storefront .site-footer { margin-top: 120px; }
-  .video-play { width: 82px; height: 82px; font-size: 1.35rem; }
+.storefront .site-footer { margin-top: 36px; }
+@media (max-width: 679px) {
+  .academy-nav { flex-basis: 100%; }
+  .storefront :is(section, details)[id] { scroll-margin-top: 58px; }
 }
-@media (min-width: 1000px) {
-  .storefront .section-block { margin-top: 142px; }
-  .storefront .carousel-controls { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
